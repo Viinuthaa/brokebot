@@ -37,3 +37,6 @@ Measured across **100,000** mixed `LIMIT`, `MARKET`, and `CANCEL` commands (`npm
 
 ---
 
+## Status
+
+Built and deployed.
